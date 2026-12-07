@@ -2,6 +2,35 @@
 """Nieuwsartikelen. Elke tuple: slug, datum, rfc822, titel, description, samenvatting, tekst."""
 
 ARTIKELEN = [
+    ('kunststof-kozijnen-vervangen-bij-een-verbouwing', '2026-11-23', 'Mon, 23 Nov 2026 09:00:00 +0100',
+     'Kunststof kozijnen vervangen tijdens een verbouwing: volgorde en planning',
+     'Wie verbouwt, kan de kozijnen in een keer meenemen. In welke volgorde dat het beste gaat en waar de planning op vastloopt.',
+     'Kozijnen vervangen is een klus die veel andere werkzaamheden raakt. Wie dat combineert met een verbouwing, kan schade en dubbel werk voorkomen door de volgorde goed te kiezen.',
+     """
+Bij een grote verbouwing komen de kozijnen vaak pas aan het eind ter sprake. Dat is jammer, want vervangen raakt het stucwerk, de vensterbanken, de gevelisolatie en soms de elektra. Wie de kozijnen op tijd meeneemt in de planning, voorkomt dat nieuw werk later weer open moet.
+
+## Waarom de kozijnen vroeg in de planning horen
+
+Bij het uitbreken van oude houten kozijnen komt het metselwerk rond de opening vrij. Daarbij kan stucwerk aan de binnenkant beschadigen en moeten de vensterbanken er vaak uit. Is de woonkamer net opnieuw gestuct en geschilderd, dan betekent dat herstelwerk. De logische volgorde is daarom: eerst ruwbouw en eventuele gevelaanpassingen, dan de kozijnen, daarna de afwerking binnen.
+
+Wordt de spouwmuur geïsoleerd of krijgt de gevel buitenisolatie, dan moet ook dat op elkaar worden afgestemd. De aansluiting tussen kozijn en isolatie bepaalt voor een groot deel of er later koudebruggen en vochtplekken ontstaan.
+
+## Levertijd en inmeten
+
+Kunststof kozijnen worden op maat gemaakt. Tussen inmeten en plaatsen zitten doorgaans enkele weken. Bij een verbouwing waarbij openingen worden vergroot of verplaatst, kan pas worden ingemeten als het metselwerk klaar is. Wie dat niet meeneemt in de planning, ziet de bouw een paar weken stilliggen terwijl de woning open staat. Een kozijnenbedrijf kan vaak al vooraf een offerte maken op basis van tekeningen, zodat bij het definitieve inmeten alleen de maten nog worden bevestigd.
+
+## Een bedrijf met ervaring in verbouwingen
+
+Bij losse vervanging werkt een kozijnenbedrijf in een bewoond huis. Bij een verbouwing werkt het tussen andere vakmensen in, met een aannemer, een stukadoor en soms een installateur. Afspraken over wie de aansluitingen afwerkt en wie de vensterbanken plaatst, horen vooraf vast te liggen. In Zeeland levert en monteert [Scheren Kunststof Kozijnen](https://www.scherenkunststofkozijnen.nl/ "dofollow") al sinds 1990 kozijnen, deuren en ramen, zowel bij vervanging als bij nieuwe openingen. Voor projecten in de omgeving van Goes staat er meer informatie op [scherenkunststofkozijnen.nl](https://www.scherenkunststofkozijnen.nl/kunststof-kozijnen-goes/ "dofollow").
+
+## Kosten en subsidie
+
+De prijs van kunststof kozijnen hangt af van de maat, het type glas, het aantal draaiende delen en de kleur. Een kleur of houtnerf aan de buitenzijde maakt een kozijn duurder dan wit. Bij een verbouwing is het verstandig om meteen naar HR++ of triple glas te kijken, omdat de isolatie dan in een keer op niveau komt. Voor isolerend glas in combinatie met nieuwe kozijnen bestaan regelingen zoals de ISDE, waarvan de voorwaarden jaarlijks veranderen. Het loont om die vooraf na te gaan, omdat de aanvraag soms al voor de start van de werkzaamheden moet zijn ingediend.
+
+## Samengevat
+
+Kozijnen horen vroeg in de planning, na de ruwbouw en voor de afwerking binnen. Laat op tijd inmeten, leg de afspraken over aansluitingen vast en neem glas en subsidie meteen mee. Dan blijft de verbouwing op schema en hoeft er achteraf niets opnieuw.
+"""),
     ('car-verzekering-bij-een-verbouwing', "2026-09-07", "Mon, 07 Sep 2026 09:00:00 +0200",
      'Een CAR-verzekering bij een grote verbouwing: wanneer die zinvol is',
      'Bij een aanbouw of renovatie is niet vanzelf duidelijk wie schade aan het werk betaalt. Wanneer een CAR-verzekering voor de huiseigenaar zinvol is.',
