@@ -2,6 +2,89 @@
 """Nieuwsartikelen. Elke tuple: slug, datum, rfc822, titel, description, samenvatting, tekst."""
 
 ARTIKELEN = [
+    ('hor-velux-dakraam-muggen', '2026-12-10', 'Thu, 10 Dec 2026 09:00:00 +0100',
+     'Frisse lucht zonder muggen met een hor voor je VELUX dakraam',
+     'Een insectenhor voor een VELUX dakraam laat frisse lucht binnen en houdt muggen buiten. Over werking, maatvoering en onderhoud.',
+     'Na een warme zomerdag is er weinig fijner dan het openzetten van je dakraam. De frisse buitenlucht zorgt ervoor dat de slaapkamer afkoelt en aangenamer aanvoelt. Helaas weten muggen, vliegen en andere insecten diezelfde opening ook te vinden.',
+     """
+Een hor voor je VELUX dakraam biedt hiervoor een praktische oplossing. Je kunt blijven ventileren zonder dat je voortdurend ongewenste bezoekers in huis krijgt.
+
+## Hoe werkt een hor voor een schuin dakraam?
+
+Een insectenhor voor een VELUX dakraam werkt anders dan veel traditionele horren voor verticale ramen.
+
+De hor wordt bij veel uitvoeringen aan de binnenzijde van de dakraamopening gemonteerd. Hierdoor blijft er ruimte over voor het bewegende raamgedeelte.
+
+Wanneer je wilt ventileren, trek je het horrengaas naar beneden. Heb je de hor niet nodig? Dan berg je het gaas weer op in de cassette.
+
+Zo blijft het dakraam gewoon bruikbaar en behoud je zoveel mogelijk daglicht en uitzicht.
+
+## Waarom een insectenhor ideaal is voor slaapkamers
+
+Muggen zijn vooral vervelend wanneer je probeert te slapen. Veel mensen houden daarom hun dakraam gesloten, zelfs wanneer het buiten aangenaam koel is.
+
+Met een insectenhor hoef je minder snel te kiezen tussen frisse lucht en het buitenhouden van insecten.
+
+Een hor is onder andere geschikt voor:
+
+- Slaapkamers op zolder.
+- Kinderkamers onder een schuin dak.
+- Thuiswerkplekken.
+- Badkamers met een dakraam.
+- Hobbykamers waarin regelmatig wordt geventileerd.
+
+Ook voor mensen die vlak bij water, bomen of weilanden wonen, kan een insectenhor een waardevolle toevoeging zijn.
+
+## Let goed op de afmetingen van de insectenhor
+
+Bij het bestellen van een VELUX insectenhor is alleen de maatcode van het dakraam niet altijd voldoende.
+
+Omdat de hor aan de binnenzijde van de raamopening wordt bevestigd, kunnen ook de afmetingen van de binnenafwerking bepalend zijn.
+
+Meet daarom volgens de instructies van de fabrikant. Controleer de breedte en hoogte van de opening en kijk of er voldoende ruimte beschikbaar is voor de cassette en geleiders.
+
+Bij een onjuiste maat kan het voorkomen dat het horrengaas niet goed aansluit of dat de montage niet mogelijk is.
+
+## Welke insectenhor past bij jouw dakraam?
+
+Bij de keuze voor een hor zijn de afmetingen, het type dakraam en de aanwezige binnenafwerking belangrijk.
+
+Een originele [VELUX insectenhor voor je dakraam](https://dakraamplaza.nl/velux-raamdecoratie/insectenhor/ "dofollow") is ontworpen voor toepassing bij geschikte VELUX dakramen.
+
+Controleer bij bijzondere raamcombinaties, zoals meerdere dakramen in één kozijn, altijd vooraf of er een passende insectenhor beschikbaar is.
+
+## Onderhoud van je dakraamhor
+
+Een insectenhor heeft doorgaans weinig onderhoud nodig. Toch is het verstandig om het gaas en de geleiders af en toe schoon te maken.
+
+Verwijder voorzichtig stof en vuil met een zachte borstel of doek. Vermijd agressieve schoonmaakmiddelen en scherpe voorwerpen die het gaas kunnen beschadigen.
+
+Controleer regelmatig of de geleiders schoon zijn. Hierdoor blijft de hor gemakkelijker bewegen.
+
+## Veelgestelde vragen over VELUX insectenhorren
+
+### Houdt een insectenhor ook kleine muggen tegen?
+
+Het gaas is bedoeld om veelvoorkomende insecten buiten te houden. Hoe effectief dit is bij zeer kleine insecten, hangt mede af van de maaswijdte en de aansluiting rondom de hor.
+
+### Kan ik mijn dakraam nog openen met een hor?
+
+Ja, bij een geschikte insectenhor en correcte montage blijft het dakraam bruikbaar. Afhankelijk van de bediening moet je de hor mogelijk eerst openen om bij de raamgreep te komen.
+
+### Is een insectenhor ook geschikt voor oudere VELUX dakramen?
+
+Dat is in veel situaties mogelijk. De beschikbare montageruimte en afmetingen zijn hierbij belangrijk. Controleer altijd de geschiktheid voordat je bestelt.
+
+### Laat een insectenhor voldoende frisse lucht door?
+
+Ja. Het gaas laat lucht door, al kan het de luchtstroom enigszins beperken.
+
+## Maak jouw slaapkamer klaar voor de zomer
+
+Een insectenhor is een relatief eenvoudige manier om het wooncomfort onder een schuin dak te verbeteren. Je kunt vaker genieten van frisse buitenlucht, zonder dat muggen en vliegen gemakkelijk naar binnen komen.
+
+Bij Dakraamplaza vind je verschillende maten originele VELUX insectenhorren. Zo kies je een passende oplossing voor jouw dakraam.
+"""),
     ('kunststof-kozijnen-vervangen-bij-een-verbouwing', '2026-11-23', 'Mon, 23 Nov 2026 09:00:00 +0100',
      'Kunststof kozijnen vervangen tijdens een verbouwing: volgorde en planning',
      'Wie verbouwt, kan de kozijnen in een keer meenemen. In welke volgorde dat het beste gaat en waar de planning op vastloopt.',
