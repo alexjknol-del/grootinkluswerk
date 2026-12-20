@@ -2,6 +2,29 @@
 """Nieuwsartikelen. Elke tuple: slug, datum, rfc822, titel, description, samenvatting, tekst."""
 
 ARTIKELEN = [
+    ('zelf-sjouwen-met-grofvuil', '2026-12-20', 'Sun, 20 Dec 2026 09:00:00 +0100',
+     'Waarom zelf sjouwen met grofvuil?',
+     'Grofvuil zelf afvoeren kost veel tijd en moeite. Over wanneer een grofvuilcontainer handiger is en waar op te letten.',
+     'Iedereen die ooit een huis heeft opgeruimd, verbouwd of verhuisd, kent het probleem: stapels grofvuil die maar niet weg lijken te gaan. Zelf sjouwen met zware meubels, oude apparaten of bouwafval kost niet alleen tijd, maar ook veel energie en risico op blessures. Gelukkig is er een eenvoudige oplossing die steeds populairder wordt: een grofvuil container huren. Hiermee bespaar je jezelf het gesjouw en zorg je dat al je afval op een efficiënte en verantwoorde manier wordt afgevoerd. In deze blogpost ontdek je waarom het huren van een container de slimste keuze is, welke voordelen dit biedt en waar je op moet letten.',
+     """
+## De fysieke belasting van grofvuil zelf vervoeren
+
+Ik weet nog goed hoe ik ooit met een vriend een oude bank de trap af probeerde te sjouwen. Na een halfuur puffen en zweten hadden we amper de helft van de klus geklaard, en mijn rug voelde dagen later nog aan alsof er een vrachtwagen overheen was gereden. Dat is precies het probleem met grofvuil zelf vervoeren: je onderschat al die kratten, kasten en apparaten die ineens loodzwaar blijken te zijn. Naast het risico op rugklachten en spierpijn, loop je ook kans op snijwonden of klemmende vingers. En dan heb je vaak nog niet eens het juiste voertuig of genoeg helpende handen om alles in één keer weg te krijgen.
+
+## Tijdsbesparing door een grofvuil container huren
+
+Tijd heb je nooit genoeg, zeker niet wanneer je middenin een verhuizing of verbouwing zit. Zelf meerdere ritten maken naar de milieustraat kost al snel een hele zaterdag, en dan heb je het nog niet eens over het inladen en uitladen. Met een huurcontainer voor je grofvuil regel je dat je spullen in één keer worden opgehaald. Je gooit alles in de container die voor je deur staat, en de rest wordt geregeld. Zo houd je tijd over voor de dingen die er echt toe doen, zoals je nieuwe huis inrichten of gewoon even bijkomen van alle drukte.
+
+## Milieuvriendelijke afvoer en verwerking van afval
+
+Wat veel mensen niet weten, is dat een groot deel van je grofvuil prima hergebruikt kan worden, mits het goed gescheiden en verwerkt wordt. Professionele afvalverwerkers hebben de kennis en apparatuur om hout, metaal, kunststof en elektronica apart te verwerken, zodat waardevolle materialen niet zomaar op de vuilnisbelt belanden. Dit scheiden gebeurt vaak pas na het ophalen, in gespecialiseerde sorteerinstallaties. Zo draag je, zonder dat je er zelf veel moeite voor hoeft te doen, bij aan een duurzamere afvalketen. Via een platform als [Afval.nl](https://www.afval.nl/ "dofollow") kun je precies zien hoe dit proces in zijn werk gaat en welke stappen er worden genomen om jouw afval verantwoord te verwerken.
+
+## Kostenvergelijking: zelf doen versus uitbesteden
+
+Op het eerste gezicht lijkt zelf regelen de goedkopere optie, maar reken je het goed door, dan valt dat vaak tegen. Denk aan brandstofkosten voor meerdere ritten, het huren van een bestelbus en de tijd die je kwijt bent, tijd die je ook productief had kunnen besteden. Daarnaast riskeer je een boete als je afval verkeerd aanbiedt of op de verkeerde plek dumpt. Wanneer je kiest om een [grofvuil container huren](https://www.afval.nl/container-huren/grofvuilcontainer-huren/ "dofollow") als optie te overwegen, betaal je een vast bedrag en weet je precies waar je aan toe bent. Geen verrassingen achteraf, gewoon duidelijkheid vooraf.
+
+Grofvuil wegbrengen hoeft geen gedoe te zijn als je kiest voor de juiste oplossing. Door een grofvuil container huren, bespaar je niet alleen fysieke inspanning en tijd, maar draag je ook bij aan een milieuvriendelijke verwerking van je afval. De kosten vallen vaak mee wanneer je alle voordelen in overweging neemt, zoals gemak, snelheid en zekerheid over correcte afvoer. Of je nu een huis opruimt, verbouwt of verhuist, een container regelen is een praktische keuze die je veel stress bespaart. Overweeg daarom voortaan niet zelf te sjouwen, maar laat professionals het zware werk voor je doen.
+"""),
     ('hor-velux-dakraam-muggen', '2026-12-10', 'Thu, 10 Dec 2026 09:00:00 +0100',
      'Frisse lucht zonder muggen met een hor voor je VELUX dakraam',
      'Een insectenhor voor een VELUX dakraam laat frisse lucht binnen en houdt muggen buiten. Over werking, maatvoering en onderhoud.',
