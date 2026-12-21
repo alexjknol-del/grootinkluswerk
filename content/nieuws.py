@@ -2,6 +2,42 @@
 """Nieuwsartikelen. Elke tuple: slug, datum, rfc822, titel, description, samenvatting, tekst."""
 
 ARTIKELEN = [
+    ('aardlekschakelaar-springt-eruit-zo-vind-je-de-oorzaak', '2026-12-21', 'Mon, 21 Dec 2026 09:00:00 +0100',
+     'Aardlekschakelaar springt eruit: zo vind je de oorzaak',
+     'Je zet de waterkoker aan en ineens is het donker. In de meterkast staat de aardlekschakelaar naar beneden.',
+     'Je zet de waterkoker aan en ineens is het donker. In de meterkast staat de aardlekschakelaar naar beneden. Opnieuw omzetten werkt, tot het een uur later weer gebeurt. Zo zoek je stap voor stap waar het misgaat.',
+     """
+
+## Wat een aardlekschakelaar doet
+
+Een aardlekschakelaar vergelijkt de stroom die een groep in gaat met de stroom die terugkomt. Is er een verschil, dan lekt er stroom weg, bijvoorbeeld via een apparaat met een isolatiefout of via een mens. De schakelaar schakelt dan binnen een fractie van een seconde uit. De klacht “[aardlekschakelaar springt eruit](https://technischgemak.nl/aardlekschakelaar-springt-eruit/ "dofollow")” betekent dus dat hij precies doet waarvoor hij bedoeld is.
+
+De meeste huizen hebben er twee of meer, elk met een paar groepen eronder. Kijk in de meterkast welke groepen bij welke aardlekschakelaar horen. Druk ook af en toe op het testknopje van de aardlekschakelaar. Valt hij uit, dan werkt hij. Gebeurt er niets, laat hem dan controleren.
+
+## Zoek het apparaat
+
+Begin met de apparaten. Trek alle stekkers uit de stopcontacten op de groepen die zijn uitgevallen en zet de aardlekschakelaar weer aan. Steek daarna de apparaten één voor één terug. Springt hij eruit bij een bepaald apparaat, dan weet je genoeg. Waterkokers, wasmachines, vaatwassers en buitenverlichting zijn bekende veroorzakers.
+
+Een apparaat dat de aardlek laat springen, gebruik je niet meer tot het is nagekeken of vervangen.
+
+## Zoek de groep
+
+Springt hij er ook zonder apparaten uit, dan zit het probleem in de installatie zelf. Zet alle groepen onder die aardlekschakelaar uit, zet de aardlek aan en schakel dan de groepen één voor één in. De groep waarbij hij uitvalt, is de verdachte. Noteer welke groep het is, ook als hij na een tweede poging blijft staan. Bij een terugkerend probleem is die informatie goud waard voor de installateur.
+
+Denk aan vocht. Een buitenstopcontact na een regenbui, een lamp in de badkamer of een kabel naar de schuur kunnen allemaal lekstroom veroorzaken. Ook een spijker of schroef door een leiding bij een recente klus is een bekende oorzaak.
+
+## Overbelasting is iets anders
+
+Valt alleen één groep uit en blijft de aardlekschakelaar staan, dan is het eerder overbelasting of kortsluiting. Te veel zware apparaten op één groep, zoals een waterkoker, een magnetron en een kachel tegelijk, laten de installatieautomaat uitschakelen. Spreid die apparaten over verschillende groepen.
+
+## Lampen en schakelaars
+
+Soms is de oorzaak klein. Een lamp die flikkert of een schakelaar die warm wordt, kan wijzen op een losse aansluiting. Ook de melding “[lichtknop doet het niet](https://technischgemak.nl/lichtknop-doet-het-niet-complete-gids-voor-alle-elektrische-problemen/ "dofollow")” kan dezelfde oorzaak hebben als een springende aardlek: een slecht contact, vocht of een versleten schakelaar. Vervang een schakelaar alleen als de groep is uitgeschakeld en je met een spanningzoeker hebt gecontroleerd dat er geen spanning op staat.
+
+## Wanneer je stopt
+
+Vind je de oorzaak niet, of ruik je een schroeilucht in de meterkast, schakel dan de betrokken groepen uit en bel een erkende installateur. Plak de aardlekschakelaar nooit vast of vervang hem niet door een ongevoeliger type. Hij is er om brand en elektrocutie te voorkomen.
+"""),
     ('zelf-sjouwen-met-grofvuil', '2026-12-20', 'Sun, 20 Dec 2026 09:00:00 +0100',
      'Waarom zelf sjouwen met grofvuil?',
      'Grofvuil zelf afvoeren kost veel tijd en moeite. Over wanneer een grofvuilcontainer handiger is en waar op te letten.',
