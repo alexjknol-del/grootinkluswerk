@@ -2,6 +2,68 @@
 """Nieuwsartikelen. Elke tuple: slug, datum, rfc822, titel, description, samenvatting, tekst."""
 
 ARTIKELEN = [
+    ('wanneer-gebruik-je-een-hoogwerker-bij-een-verbouwing', '2026-12-21', 'Mon, 21 Dec 2026 10:00:00 +0100',
+     'Wanneer gebruik je een hoogwerker bij een verbouwing?',
+     'Ga je op hoogte klussen tijdens een verbouwing? Wanneer een hoogwerker uitkomst biedt en welk type geschikt is voor de werkzaamheden.',
+     'Bij een grote verbouwing moet je regelmatig op hoogte werken. Een ladder of steiger is niet voor iedere klus geschikt. Afhankelijk van de werkzaamheden kan een hoogwerker een praktische oplossing zijn.',
+     """
+
+Bij een grote verbouwing moet je regelmatig op hoogte werken. Denk aan het vervangen van gevelbekleding, het schilderen van kozijnen of het herstellen van dakgoten. Een ladder of steiger is niet voor iedere klus geschikt. Afhankelijk van de werkzaamheden kan een hoogwerker een praktische oplossing zijn.
+
+## Voor welke klussen is een hoogwerker geschikt?
+
+Een hoogwerker is vooral handig wanneer je op moeilijk bereikbare plekken moet werken of regelmatig van werkpositie verandert. Je hoeft dan niet steeds een steiger af te breken en opnieuw op te bouwen.
+
+Tijdens een verbouwing kan een hoogwerker worden ingezet voor verschillende werkzaamheden:
+
+- Schilderen van gevels en kozijnen.
+- Vervangen van gevelbekleding.
+- Repareren en vervangen van dakgoten.
+- Uitvoeren van metsel- en voegwerk.
+- Monteren van zonwering.
+- Onderhouden van daken en boeidelen.
+
+Bij werkzaamheden waarbij je langere tijd op dezelfde plek werkt, kan een steiger juist praktischer zijn. Bekijk daarom vooraf welke werkzaamheden je gaat uitvoeren en hoeveel bewegingsvrijheid je nodig hebt.
+
+## Welk type hoogwerker heb je nodig?
+
+Hoogwerkers zijn verkrijgbaar in verschillende uitvoeringen. De beschikbare ruimte rondom de woning, de ondergrond en de benodigde werkhoogte bepalen mede welke machine geschikt is.
+
+Bij een specialist zoals [Totaallift](https://www.totaallift.nl/ "dofollow") vind je verschillende soorten hoogwerkers voor bouw-, renovatie- en onderhoudswerkzaamheden.
+
+## Schaarhoogwerker
+
+Een schaarhoogwerker beweegt voornamelijk verticaal en beschikt doorgaans over een relatief ruim werkplatform. Dit type is geschikt voor werkzaamheden waarbij je recht boven de opstelplaats moet werken.
+
+### Spinhoogwerker
+
+Een spinhoogwerker is compact en kan, afhankelijk van het model, door smalle doorgangen. Hierdoor is deze bijvoorbeeld geschikt voor werkzaamheden aan de achterzijde van een woning die moeilijk bereikbaar is.
+
+### Telescoophoogwerker
+
+Een telescoophoogwerker beschikt over een uitschuifbare arm waarmee je zowel in de hoogte als horizontaal bereik hebt. Dit is handig wanneer je niet direct onder de werkplek kunt komen.
+
+### Controleer de ruimte rondom de woning
+
+Niet alleen de werkhoogte is belangrijk bij het kiezen van een hoogwerker. Ook de bereikbaarheid en draagkracht van de ondergrond spelen een rol.
+
+Een smalle oprit, zachte tuingrond, hoogteverschillen of een overkapping kunnen de mogelijkheden beperken. Controleer daarnaast of er voldoende ruimte is om de machine veilig op te stellen en te bedienen.
+
+Moet de hoogwerker op de openbare weg of stoep staan? Informeer dan vooraf bij de gemeente naar eventuele vergunningen, meldingen en verkeersmaatregelen.
+
+## Veilig werken op hoogte
+
+Het gebruik van een hoogwerker vraagt om kennis van de machine en de bijbehorende veiligheidsvoorschriften. Zorg dat de bediener voldoende is opgeleid en geïnstrueerd, controleer de keuringsstatus en houd rekening met de weersomstandigheden.
+
+Ook het maximale draagvermogen van het werkplatform is belangrijk. Niet alleen het gewicht van de personen telt mee, maar ook dat van gereedschap en bouwmaterialen. Volg altijd de gebruiksinstructies van de fabrikant.
+
+## Neem de hoogwerker mee in je verbouwplanning
+
+Bepaal vooraf welke werkzaamheden op hoogte plaatsvinden en probeer deze waar mogelijk te combineren. Wanneer bijvoorbeeld de schilder, gevelspecialist en installateur allemaal een hoogwerker nodig hebben, kan een goede afstemming onnodige kosten en vertraging voorkomen.
+
+Door het juiste materieel op het juiste moment beschikbaar te hebben, verloopt de verbouwing efficiënter en beperk je de risico’s van werken op hoogte.
+
+"""),
     ('aardlekschakelaar-springt-eruit-zo-vind-je-de-oorzaak', '2026-12-21', 'Mon, 21 Dec 2026 09:00:00 +0100',
      'Aardlekschakelaar springt eruit: zo vind je de oorzaak',
      'Je zet de waterkoker aan en ineens is het donker. In de meterkast staat de aardlekschakelaar naar beneden.',
