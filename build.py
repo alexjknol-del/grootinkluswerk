@@ -824,8 +824,20 @@ site.add('/partners/', T('Partners'),
          'Externe bronnen over verbouwen, vergunningen en bouwkosten waar Grootinkluswerk.nl naar verwijst.',
          PARTNERS, h1='Partners', priority='0.4')
 
+FOTOS = {'nieuws/aardlekschakelaar-springt-eruit-zo-vind-je-de-oorzaak/': '<figure style="margin:0 0 24px"><img src="/nieuws/aardlekschakelaar-springt-eruit-zo-vind-je-de-oorzaak/foto.jpg" alt="Technicus controleert een schakelkast" width="1200" height="800" style="display:block;width:100%;height:auto;border-radius:8px"></figure>'}
+
 if __name__ == '__main__':
+    import os
+    bewaard = {p: open('dist/' + p + 'foto.jpg', 'rb').read() for p in FOTOS}
     aantal = site.build('dist')
+    for p, figuur in FOTOS.items():
+        with open('dist/' + p + 'foto.jpg', 'wb') as f:
+            f.write(bewaard[p])
+        with open('dist/' + p + 'index.html', encoding='utf-8') as f:
+            h = f.read()
+        merk = 'Gepubliceerd op 21 december 2026</p>'
+        with open('dist/' + p + 'index.html', 'w', encoding='utf-8') as f:
+            f.write(h.replace(merk, merk + figuur + '\n', 1))
     site.rss('dist', [dict(title=t, path='/nieuws/%s/' % s, rfc822=rfc, summary=sam)
                       for s, _d, rfc, t, _desc, sam, _md in C_NIEUWS.ARTIKELEN])
     print('%d pagina\'s geschreven naar dist/' % aantal)
