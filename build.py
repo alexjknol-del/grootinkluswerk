@@ -824,18 +824,22 @@ site.add('/partners/', T('Partners'),
          'Externe bronnen over verbouwen, vergunningen en bouwkosten waar Grootinkluswerk.nl naar verwijst.',
          PARTNERS, h1='Partners', priority='0.4')
 
-FOTOS = {'nieuws/aardlekschakelaar-springt-eruit-zo-vind-je-de-oorzaak/': '<figure style="margin:0 0 24px"><img src="/nieuws/aardlekschakelaar-springt-eruit-zo-vind-je-de-oorzaak/foto.jpg" alt="Technicus controleert een schakelkast" width="1200" height="800" style="display:block;width:100%;height:auto;border-radius:8px"></figure>'}
+FOTOS = {'nieuws/van-het-gas-af-meterkast/': '<figure style="margin:0 0 24px"><img src="/nieuws/van-het-gas-af-meterkast/foto.jpg" alt="Moderne woning met houten geveldelen" width="880" height="550" style="display:block;width:100%;height:auto;border-radius:8px"></figure>',
+         'nieuws/aardlekschakelaar-springt-eruit-zo-vind-je-de-oorzaak/': '<figure style="margin:0 0 24px"><img src="/nieuws/aardlekschakelaar-springt-eruit-zo-vind-je-de-oorzaak/foto.jpg" alt="Technicus controleert een schakelkast" width="1200" height="800" style="display:block;width:100%;height:auto;border-radius:8px"></figure>'}
 
 if __name__ == '__main__':
     import os
-    bewaard = {p: open('dist/' + p + 'foto.jpg', 'rb').read() for p in FOTOS}
+    import re
+    fotobestand = lambda p: 'dist/' + p + 'foto.jpg'
+    bewaard = {p: open(fotobestand(p), 'rb').read() for p in FOTOS if os.path.exists(fotobestand(p))}
     aantal = site.build('dist')
     for p, figuur in FOTOS.items():
-        with open('dist/' + p + 'foto.jpg', 'wb') as f:
-            f.write(bewaard[p])
+        if p in bewaard:
+            with open(fotobestand(p), 'wb') as f:
+                f.write(bewaard[p])
         with open('dist/' + p + 'index.html', encoding='utf-8') as f:
             h = f.read()
-        merk = 'Gepubliceerd op 21 december 2026</p>'
+        merk = re.search(r'Gepubliceerd op [^<]*</p>', h).group(0)
         with open('dist/' + p + 'index.html', 'w', encoding='utf-8') as f:
             f.write(h.replace(merk, merk + figuur + '\n', 1))
     site.rss('dist', [dict(title=t, path='/nieuws/%s/' % s, rfc822=rfc, summary=sam)
