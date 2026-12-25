@@ -2,6 +2,57 @@
 """Nieuwsartikelen. Elke tuple: slug, datum, rfc822, titel, description, samenvatting, tekst."""
 
 ARTIKELEN = [
+    ('van-het-gas-af-meterkast', '2026-12-25', 'Fri, 25 Dec 2026 09:00:00 +0100',
+     'Van het gas af bij een grote verbouwing: wat de meterkast moet aankunnen',
+     'Warmtepomp, inductie en een laadpaal: wat vraagt een huis zonder gas van de meterkast, en wanneer is een zwaardere aansluiting nodig?',
+     'Warmtepomp, inductie en een laadpaal: wat vraagt een huis zonder gas van de meterkast, en wanneer is een zwaardere aansluiting nodig?',
+     """
+Een grote verbouwing is een logisch moment om van het gas af te gaan. De vloer ligt open, de keuken wordt vervangen en er komt toch een installateur over de vloer. Alles wat eerst op gas liep, komt dan op de elektrische installatie terecht.
+
+## Het vermogen op een rij
+
+| Toestel | Vermogen |
+| --- | --- |
+| Warmtepomp | 2 tot 4 kW |
+| Bijverwarming in de warmtepomp | 3 tot 9 kW |
+| Inductiekookplaat | 7,4 kW |
+| Boiler | 2 tot 3 kW |
+| Laadpaal | 3,7 tot 11 kW |
+
+Opgeteld komt dat boven de 20 kilowatt uit. Niet alles draait tegelijk, maar op een koude avond in januari staan verwarming, kookplaat en laadpaal wel samen aan.
+
+## Wat de aansluiting levert
+
+Een aansluiting van 1 x 35 ampère levert ongeveer 8 kilowatt. Dat is te krap voor een woning zonder gas. Met 3 x 25 ampère is ruim 17 kilowatt beschikbaar, en daar komen de meeste eengezinswoningen mee uit. De omzetting vraagt werk van twee partijen: de netbeheerder past de aansluiting aan en de installateur maakt de groepenkast geschikt. Wat dat inhoudt, is te lezen op [vonkstraelektra.nl](https://vonkstraelektra.nl/3-fase-aansluiting/ "dofollow").
+
+Begin hiermee voordat de rest van de planning vaststaat. In gebieden met een vol stroomnet kan een zwaardere aansluiting maanden duren, en soms langer.
+
+## De groepenkast
+
+Een gasloos huis heeft al snel tien tot vijftien groepen nodig. De warmtepomp, de kookplaat, de boiler en de laadpaal krijgen elk een eigen groep. Verdeel ze over de drie fasen, zodat niet alles op dezelfde fase komt. Een kast met wat reserve is verstandig, want zonnepanelen of een thuisbatterij volgen vaak later.
+
+Bij een kast van voor 2000 is vervangen vrijwel altijd nodig. Het werk kost meestal een dag. [Vonkstra Elektra](https://vonkstraelektra.nl/groepenkast-vervangen/ "dofollow") zet uiteen hoe een indeling tot stand komt.
+
+## Volgorde van de werkzaamheden
+
+1. Isoleren en kieren dichten, zodat de warmtepomp kleiner kan zijn
+2. Warmteverlies laten berekenen
+3. Verzwaring van de aansluiting aanvragen
+4. Leidingen leggen tijdens de ruwbouw, ook voor toestellen die later komen
+5. Groepenkast plaatsen
+6. Toestellen aansluiten
+7. Gasaansluiting laten verwijderen
+
+De eerste stap wordt nog weleens overgeslagen. Dan komt er een te grote warmtepomp te staan, met een te zware aansluiting en hogere vaste kosten als gevolg.
+
+## Loze leidingen
+
+Trek bij een open vloer ook lege buizen naar de oprit, de schuur en het dak. Een buis kost nu een paar tientjes. Achteraf betekent dezelfde route hak- en breekwerk. Noteer op de tekening waar elke buis begint en eindigt en doe er een trekdraad in.
+
+## Slim verdelen
+
+Met een regeling die het totale verbruik meet, kan een laadpaal terugschakelen als de kookplaat aangaat. Dat houdt het verbruik onder de grens van de aansluiting en maakt een nog zwaardere aansluiting overbodig. Leg in de offerte vast dat de systemen met elkaar kunnen samenwerken, want niet elk merk spreekt dezelfde taal.
+"""),
     ('wanneer-gebruik-je-een-hoogwerker-bij-een-verbouwing', '2026-12-21', 'Mon, 21 Dec 2026 10:00:00 +0100',
      'Wanneer gebruik je een hoogwerker bij een verbouwing?',
      'Ga je op hoogte klussen tijdens een verbouwing? Wanneer een hoogwerker uitkomst biedt en welk type geschikt is voor de werkzaamheden.',
